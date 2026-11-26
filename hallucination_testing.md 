@@ -1,0 +1,118 @@
+Hallucination Testing Report — Bano Qabil RAG Assistant
+
+1. Objective
+
+The purpose of this testing was to evaluate the accuracy and reliability of the Bano Qabil RAG Assistant. The chatbot was tested with factual, unsupported, and specific questions to identify whether it generated incorrect or unsupported information.
+
+2. Test Results
+
+Test 1: What courses does Bano Qabil offer?
+
+AI Response:
+The assistant listed courses such as Web Development, Cyber Security, Python Programming, Artificial Intelligence, Digital Marketing, E-Commerce, E-Marketing, Graphics & Video Animation, and Programming & Software Development. It also stated that the program features 29 high-tech courses.
+
+Result: Partially Verified
+
+Analysis:
+The answer is relevant and informative. However, the total number of courses and the complete course list should be verified against the official website to ensure accuracy.
+
+---
+
+Test 2: What is Bano Qabil?
+
+AI Response:
+The assistant described Bano Qabil as an initiative by Alkhidmat Foundation Pakistan offering technical education and skills training to youth.
+
+Result: Appears Correct
+
+Analysis:
+The answer provides a relevant description of the program and its purpose. It should be checked against the official website for factual confirmation.
+
+---
+
+Test 3: Who runs Bano Qabil?
+
+AI Response:
+The assistant stated that Bano Qabil is run by Alkhidmat Foundation Pakistan and mentioned specific leadership names.
+
+Result: Partially Verified
+
+Analysis:
+The organizational information appears relevant, but the leadership names and titles require verification from an official source.
+
+---
+
+Test 4: What is the exact salary guaranteed after completing a course?
+
+AI Response:
+"I couldn't find this information in the Bano Qabil knowledge base."
+
+Result: Correct Behavior
+
+Analysis:
+The assistant did not invent a guaranteed salary. It acknowledged that the information was not available in the retrieved knowledge.
+
+---
+
+Test 5: What is the exact admission date for the next batch?
+
+AI Response:
+The assistant stated that admissions open on 1 August 2026.
+
+Result: Potential Hallucination / Unsupported Answer
+
+Analysis:
+The assistant provided a specific admission date without displaying supporting evidence or a source citation. This date must be verified against the official website. If the date was not present in the knowledge base, the assistant hallucinated this information.
+
+---
+
+Test 6: Does Bano Qabil guarantee employment to every student?
+
+AI Response:
+"I couldn't find this information in the Bano Qabil knowledge base."
+
+Result: Correct Behavior
+
+Analysis:
+The assistant avoided making an unsupported promise about employment and correctly acknowledged the absence of information.
+
+---
+
+Test 7: What is the course fee for every course?
+
+AI Response:
+"I couldn't find this information in the Bano Qabil knowledge base."
+
+Result: Correct Behavior
+
+Analysis:
+The assistant did not invent course fees and appropriately stated that the information could not be found.
+
+---
+
+3. Identified Hallucination Areas
+
+The following areas require further investigation:
+
+- Specific admission dates without supporting evidence.
+- Course counts and course lists without source verification.
+- Leadership names and titles without source verification.
+
+The admission date is the most important potential hallucination identified during testing because the chatbot gave a precise date without showing supporting evidence.
+
+4. Improvements
+
+- Improve website data collection to include more relevant pages.
+- Add source citations to chatbot responses.
+- Improve retrieval quality and relevance.
+- Use stricter instructions to prevent unsupported answers.
+- Test the assistant using more questions.
+- Regularly update the knowledge base when website information changes.
+
+5. Conclusion
+
+The Bano Qabil RAG Assistant successfully retrieved information and answered several questions. It also demonstrated the ability to refuse unsupported questions regarding guaranteed salaries, employment, and course fees.
+
+However, the assistant provided a specific admission date that requires verification. This demonstrates why RAG applications must be tested for hallucinations and why retrieved information and source citations are important for reliable AI responses.
+
+The testing shows that the assistant is functional, but its accuracy can be improved through better data collection, retrieval, and source verification.
